@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_TelemetryOSUI_FILE /home/zseferina/Development/telemetry_os_ui/TelemetryOSUI)
+set(__QT_DEPLOY_TARGET_TelemetryOSUI_TYPE EXECUTABLE)
